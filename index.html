@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NANDHA KUMAR.G Portfolio</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="OIP.jpg"/>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #a4d850;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2310cf;
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      position: relative;
+    }
+
+    .header-content h1 {
+      font-size: 2.2rem;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .header-content p {
+      margin: 8px 0 0;
+      font-size: 1.1rem;
+    }
+
+    /* Profile picture */
+    .profile-picture {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      position: absolute;
+      top: 15px;
+      left: 20px;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    nav {
+      background-color: #333;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 10px 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin: 0 12px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #a4d850;
+    }
+
+    .section-content {
+      background-color: #fff;
+      padding: 2rem;
+      margin: 1rem auto;
+      max-width: 800px;
+      border-radius: 20px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+      text-align: justify;
+    }
+
+    .section-content h2 {
+      color: #2310cf;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .download-button {
+      background-color: #2310cf;
+      color: #fff;
+      padding: 0.7rem 1.4rem;
+      text-decoration: none;
+      border-radius: 25px;
+      display: inline-block;
+      margin-top: 15px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .download-button:hover {
+      background-color: #333;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #333;
+      color: #fff;
+      margin-top: 20px;
+      font-size: 0.9rem;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .profile-picture {
+        position: static;
+        display: block;
+        margin: 0 auto 15px;
+      }
+
+      header {
+        padding-top: 3.5rem;
+      }
+
+      nav ul li {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="OIP.jpg" alt="Profile Picture" class="profile-picture" />
+    <div class="header-content">
+      <h1>NANDHA KUMAR.G Portfolio</h1>
+      <p>Computer Science Department</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <div class="section-content">
+      <h2>About Me</h2>
+      <p>
+        I'm a <b>Frontend Developer</b> passionate about creating beautiful and functional websites. 
+        I’m currently learning advanced frontend technologies and aspire to become a professional Frontend Engineer.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-content">
+      <h2>Education</h2>
+      <p><b>B.Sc - Computer Science</b></p>
+      <p>Madras University</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-content">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-content">
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="#">E-Cart Website</a></li>
+        <li><a href="#">Cloud Security (IBM)</a></li>
+        <li><a href="#">IBM Chatbot</a></li>
+        <li><a href="#">College Portal</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="section-content" style="text-align: center;">
+      <h2>Resume</h2>
+      <a href="resume.jpg" target="_blank" class="download-button">Download CV</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 NANDHA KUMAR.G | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute("href").substring(1);
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 60,
+            behavior: "smooth"
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
